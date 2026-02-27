@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتخصصون للمفاتيح | برمجة ونسخ مفاتيح السيارات والبرمجة بالباحة</title>
+    <meta name="description" content="محل المتخصصون للمفاتيح بالباحة. أفضل خدمات نسخ مفاتيح السيارات، برمجة ريموتات، فتح أقفال المنازل، ونسخ مفاتيح الشاحنات في منطقة الباحة والمملكة العربية السعودية.">
+    <meta name="keywords" content="نسخ مفاتيح الباحة, برمجة مفاتيح سيارات الباحة, محل مفاتيح الباحة, فتح سيارات الباحة, مفاتيح سيارات السعودية, فني مفاتيح الباحة, طريق الملك عبدالعزيز مفاتيح">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a; /* كحلي ملكي */
+            --secondary: #b45309; /* ذهبي محروق */
+            --accent: #facc15; /* أصفر ذهبي */
+        }
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.95) 0%, rgba(30, 58, 138, 0.8) 100%), 
+                        url('https://images.unsplash.com/photo-1517404215738-15263e9f9178?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .page-transition { transition: all 0.5s ease-in-out; }
+        .hidden-page { display: none; }
+        .service-card { transition: all 0.3s ease; border-top: 4px solid transparent; }
+        .service-card:hover { border-top-color: var(--secondary); transform: translateY(-10px); }
+        .gold-text { color: var(--secondary); }
+        .bg-royal { background-color: var(--primary); }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-[100] bg-white shadow-xl">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center cursor-pointer" onclick="showPage('main-home')">
+                <div class="bg-royal p-2 rounded-lg ml-3">
+                    <i class="fas fa-key text-white text-2xl rotate-45"></i>
+                </div>
+                <div>
+                    <span class="text-xl md:text-2xl font-black text-blue-900 block leading-none">المتخصصون</span>
+                    <span class="text-xs font-bold text-amber-600 tracking-[0.2em]">للمفاتيح والأقفال</span>
+                </div>
+            </div>
+            <div class="hidden lg:flex space-x-6 space-x-reverse font-bold text-blue-900">
+                <a href="javascript:void(0)" onclick="showPage('main-home')" class="hover:text-amber-600 transition">الرئيسية</a>
+                <div class="relative group">
+                    <button class="hover:text-amber-600 flex items-center">خدماتنا <i class="fas fa-chevron-down mr-1 text-xs"></i></button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-2xl rounded-xl p-4 w-64 top-full right-0 mt-2 border border-gray-100">
+                        <a href="javascript:void(0)" onclick="showPage('car-keys-page')" class="block py-2 hover:bg-gray-50 px-2 rounded">مفاتيح السيارات</a>
+                        <a href="javascript:void(0)" onclick="showPage('home-keys-page')" class="block py-2 hover:bg-gray-50 px-2 rounded">مفاتيح المنازل</a>
+                        <a href="javascript:void(0)" onclick="showPage('truck-keys-page')" class="block py-2 hover:bg-gray-50 px-2 rounded">مفاتيح الشاحنات</a>
+                        <a href="javascript:void(0)" onclick="showPage('programming-page')" class="block py-2 hover:bg-gray-50 px-2 rounded">برمجة الريموتات</a>
+                    </div>
+                </div>
+                <a href="#articles-section" class="hover:text-amber-600 transition">المدونة المعرفية</a>
+                <a href="#location" class="hover:text-amber-600 transition">فرع الباحة</a>
+            </div>
+            <div class="flex items-center gap-2">
+                <a href="tel:+966533040473" class="hidden sm:flex bg-royal text-white px-5 py-2 rounded-full font-bold items-center gap-2 hover:bg-blue-800 shadow-md">
+                    <i class="fas fa-phone-alt animate-pulse"></i> اتصل بنا
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="pt-20">
+
+        <!-- [HOME PAGE] -->
+        <div id="main-home" class="page-transition">
+            <!-- Hero -->
+            <section class="hero-gradient min-h-[90vh] flex items-center justify-center text-center text-white px-4">
+                <div class="max-w-5xl">
+                    <div class="inline-block bg-amber-500 text-royal px-4 py-1 rounded-full text-sm font-black mb-6 animate-bounce">
+                        أكبر مركز مفاتيح في منطقة الباحة
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-black mb-8 leading-tight">حلول المفاتيح الذكية <br><span class="text-amber-400 underline decoration-white">بأحدث التقنيات العالمية</span></h1>
+                    <p class="text-xl md:text-2xl mb-12 text-gray-100 max-w-3xl mx-auto leading-relaxed">
+                        نحن لسنا مجرد محل نسخ، نحن مركز هندسي متخصص في فك تشفير وبرمجة كافة أنواع أنظمة الأمان للسيارات والمنازل في قلب الباحة.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-6">
+                        <a href="https://wa.me/966533040473" class="bg-green-600 hover:bg-green-700 text-white px-10 py-5 rounded-2xl text-xl font-black flex items-center shadow-2xl transition-all transform hover:scale-105">
+                            <i class="fab fa-whatsapp ml-3 text-2xl"></i> اطلب الخدمة الآن
+                        </a>
+                        <button onclick="document.getElementById('services-grid').scrollIntoView()" class="bg-white text-royal px-10 py-5 rounded-2xl text-xl font-black border-b-4 border-gray-300 hover:bg-gray-100 transition-all">
+                            تصفح كافة الخدمات
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Stats -->
+            <div class="bg-white py-10 shadow-inner">
+                <div class="container mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-4xl font-black text-royal">+15</div>
+                        <div class="text-gray-500 font-bold">سنة خبرة</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-black text-royal">+10,000</div>
+                        <div class="text-gray-500 font-bold">مفتاح مبرمج</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-black text-royal">24/7</div>
+                        <div class="text-gray-500 font-bold">خدمة طوارئ</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-black text-royal">100%</div>
+                        <div class="text-gray-500 font-bold">ضمان الخدمة</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Grid -->
+            <section id="services-grid" class="py-24 container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-black text-blue-900 mb-4">تخصصاتنا الاحترافية</h2>
+                    <p class="text-gray-600">نغطي كافة احتياجاتك بأعلى المعايير</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-xl service-card cursor-pointer" onclick="showPage('car-keys-page')">
+                        <div class="w-16 h-16 bg-blue-50 text-royal rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-car-side text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">مفاتيح السيارات الذكية</h3>
+                        <p class="text-gray-600 mb-6">برمجة مفاتيح البصمة، استخراج الكود المفقود، وإلغاء المفاتيح المسروقة.</p>
+                        <span class="text-amber-600 font-bold">عرض تفاصيل الصفحة <i class="fas fa-arrow-left mr-2"></i></span>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-xl service-card cursor-pointer" onclick="showPage('home-keys-page')">
+                        <div class="w-16 h-16 bg-amber-50 text-amber-700 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-house-lock text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">أمن المنازل والفيلات</h3>
+                        <p class="text-gray-600 mb-6">تغيير سيلندرات الأبواب، نسخ مفاتيح الأمان، وفتح الأبواب المغلقة.</p>
+                        <span class="text-amber-600 font-bold">عرض تفاصيل الصفحة <i class="fas fa-arrow-left mr-2"></i></span>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-xl service-card cursor-pointer" onclick="showPage('programming-page')">
+                        <div class="w-16 h-16 bg-green-50 text-green-700 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-microchip text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">برمجة الريموتات</h3>
+                        <p class="text-gray-600 mb-6">تجديد الريموتات التالفة، تغيير البطاريات، ومزامنة الأنظمة الأصلية.</p>
+                        <span class="text-amber-600 font-bold">عرض تفاصيل الصفحة <i class="fas fa-arrow-left mr-2"></i></span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- [LANDING PAGE: CAR KEYS] -->
+        <div id="car-keys-page" class="page-transition hidden-page">
+            <div class="bg-royal py-20 text-white text-center">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-4xl font-black mb-4">برمجة مفاتيح السيارات في الباحة</h2>
+                    <p class="text-xl opacity-90">مركزنا يوفر أحدث أجهزة OBD وبرمجة الشرائح لجميع الموديلات</p>
+                </div>
+            </div>
+            <div class="container mx-auto px-4 py-16 flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-2/3">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80" class="w-full h-96 object-cover rounded-3xl shadow-lg mb-8">
+                    <h3 class="text-3xl font-black mb-6">لماذا تختار المتخصصون لسيارتك؟</h3>
+                    <div class="prose prose-lg text-gray-700 max-w-none leading-relaxed">
+                        <p>في مدينة الباحة، تعتبر التضاريس والمناخ عاملاً مؤثراً في كفاءة القطع الإلكترونية، لذا نحن نوفر مفاتيح أصلية تتحمل درجات الحرارة والاستخدام المتكرر. نحن نخدم جميع العلامات التجارية: <strong>تويوتا، هيونداي، فورد، جي إم سي، مرسيدس، وبي إم دبليو.</strong></p>
+                        <ul class="space-y-4 my-8">
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> نسخ مفتاح بدل فاقد في أقل من 30 دقيقة.</li>
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> برمجة الريموتات الذكية والبصمة (Smart Key).</li>
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> استخراج المفتاح المكسور من السويتش بدون خدوش.</li>
+                        </ul>
+                        <p>نحن فخورون بأننا المركز الأكثر تجهيزاً في <strong>طريق الملك عبدالعزيز بالباحة</strong>، حيث نمتلك أجهزة لا تتوفر إلا في الوكالات الكبرى، ولكن بأسعار تنافسية جداً تناسب الجميع.</p>
+                    </div>
+                </div>
+                <div class="lg:w-1/3 bg-white p-8 rounded-3xl shadow-xl h-fit border border-gray-100">
+                    <h4 class="text-xl font-black mb-6">طلب تسعيرة برمجة</h4>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="نوع السيارة وموديلها" class="w-full p-4 bg-gray-50 rounded-xl outline-none border focus:border-royal">
+                        <input type="tel" placeholder="رقم الجوال" class="w-full p-4 bg-gray-50 rounded-xl outline-none border focus:border-royal">
+                        <button type="button" class="w-full bg-amber-500 text-white font-black py-4 rounded-xl shadow-lg">إرسال عبر واتساب</button>
+                    </form>
+                    <div class="mt-8 pt-8 border-t">
+                        <p class="text-sm text-gray-500 italic">متاحون لخدمتك في جميع أحياء الباحة: حي الظفير، حي رغدان، حي الزرقاء، وحي الشهباء.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pb-12">
+                <button onclick="showPage('main-home')" class="text-royal font-bold underline">العودة للرئيسية</button>
+            </div>
+        </div>
+
+        <!-- [ARTICLES SECTION - HUGE SEO CONTENT] -->
+        <section id="articles-section" class="py-24 bg-slate-100">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-black text-blue-900 mb-4">المدونة المعرفية والأخبار</h2>
+                    <p class="text-gray-600">كل ما تحتاج معرفته عن عالم الأقفال والمفاتيح في السعودية</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <!-- Huge Article 1 -->
+                    <article class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100">
+                        <div class="p-8">
+                            <span class="text-amber-600 font-bold mb-2 block">دليل الباحة الشامل</span>
+                            <h3 class="text-2xl font-black mb-4 leading-tight text-royal">دليلك الشامل لبرمجة مفاتيح السيارات في منطقة الباحة والمملكة</h3>
+                            <div class="text-gray-600 text-sm mb-6 leading-relaxed h-48 overflow-y-auto pr-2 custom-scroll">
+                                <p class="mb-4 text-justify">
+                                    تعد عملية <strong>برمجة مفاتيح السيارات في الباحة</strong> من الخدمات الحيوية التي يحتاجها أصحاب المركبات باستمرار، خاصة مع تطور أنظمة الأمان في السيارات الحديثة. في "المتخصصون للمفاتيح"، ندرك أن فقدان مفتاح السيارة يمثل أزمة حقيقية، لذا قمنا بتوفير أحدث حلول <strong>بدل فاقد لمفاتيح السيارات</strong> في السعودية. نحن نغطي كافة أنواع المفاتيح، بدءاً من المفاتيح التقليدية وصولاً إلى <strong>مفاتيح البصمة الذكية</strong> التي تعتمد على ترددات لاسلكية مشفرة. 
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    عندما تبحث عن <strong>أفضل محل مفاتيح في الباحة</strong>، يجب أن تنظر إلى جودة الأجهزة المستخدمة. نحن في فرعنا الواقع بـ <strong>شارع طريق الملك عبدالعزيز</strong>، نستخدم أجهزة عالمية لنسخ الكود البرمجي من كمبيوتر السيارة مباشرة (ECU)، مما يضمن تشغيل السيارة بكفاءة المصنع دون التأثير على الضمان. إن خدمة <strong>نسخ المفاتيح في السعودية</strong> تطورت كثيراً، ونحن في طليعة هذا التطور.
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    تشمل خدماتنا أيضاً <strong>فتح السيارات المغلقة</strong> دون كسر الزجاج أو إتلاف الأبواب، وهي خدمة طوارئ نوفرها لسكان الباحة والمناطق المجاورة مثل بلجرشي والمخواة. نحن نعي تماماً أن <strong>أسعار برمجة مفاتيح السيارات</strong> قد تكون مرتفعة في الوكالات، لذا نوفر البديل الأصلي وبسعر يقل بنسبة 50% مع ضمان حقيقي.
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    كما نتخصص في <strong>إصلاح ريموتات السيارات</strong> التي تعرضت للماء أو التلف الميكانيكي. نقوم بتغيير الأغلفة الخارجية، الأزرار، والبطاريات لتعود كأنها جديدة. لا يقتصر عملنا على السيارات الصغيرة فقط، بل نحن مرجع في <strong>مفاتيح الشاحنات والمعدات الثقيلة</strong> (مرسيدس أكتروس، فولفو، كاتر بيلر) في منطقة جنوب المملكة.
+                                </p>
+                            </div>
+                            <button class="bg-gray-100 text-royal px-6 py-2 rounded-full font-bold hover:bg-royal hover:text-white transition">قراءة المزيد</button>
+                        </div>
+                    </article>
+
+                    <!-- Huge Article 2 -->
+                    <article class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100">
+                        <div class="p-8">
+                            <span class="text-amber-600 font-bold mb-2 block">الأمن السكني</span>
+                            <h3 class="text-2xl font-black mb-4 leading-tight text-royal">تأمين المنازل في الباحة: كيف تختار القفل المناسب لباب منزلك؟</h3>
+                            <div class="text-gray-600 text-sm mb-6 leading-relaxed h-48 overflow-y-auto pr-2 custom-scroll">
+                                <p class="mb-4 text-justify">
+                                    الأمن يبدأ من الباب، و<strong>نسخ مفاتيح المنازل</strong> بطريقة احترافية يمنع حدوث ثغرات أمنية. في "المتخصصون للمفاتيح"، نقدم استشارات مجانية حول <strong>أفضل أنواع الأقفال (الكوالين)</strong> المتوفرة في السوق السعودي. نحن نوصي دائماً باستخدام الأنظمة الإيطالية والألمانية لقوتها ومتانتها ضد محاولات الكسر.
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    إذا كنت قد انتقلت للتو إلى منزل جديد في الباحة، فإن أول خطوة يجب اتخاذها هي <strong>تغيير أقفال الأبواب</strong> أو إعادة ضبط السيلندرات (Cylinder Rekeying). هذه الخدمة نوفرها بأسعار مدروسة، حيث نقوم بتعديل القفل القديم ليعمل مع مفاتيح جديدة تماماً، مما يبطل مفعول أي نسخ قديمة قد تكون مع أطراف أخرى. 
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    تعتبر <strong>الأقفال الذكية (Smart Locks)</strong> صيحة العصر، ونحن في الباحة بدأنا بتوفير وتركيب هذه الأنظمة التي تعمل عبر البصمة أو الهاتف المحمول. إن دمج التكنولوجيا في أمان منزلك يمنحك راحة البال، حيث يمكنك تتبع الدخول والخروج من منزلك عبر تطبيق خاص. نحن الخبراء في <strong>تركيب الأقفال الإلكترونية بالباحة</strong>.
+                                </p>
+                                <p class="mb-4 text-justify">
+                                    علاوة على ذلك، نوفر خدمة <strong>نسخ مفاتيح الماستر كي (Master Key System)</strong> للمجمعات السكنية والمباني التجارية في السعودية. هذا النظام يتيح للمالك فتح جميع الأبواب بمفتاح واحد، بينما يحمل كل مستأجر مفتاحاً يفتح بابه فقط، وهو حل تنظيمي وأمني رائع للمشاريع الكبيرة في منطقة الباحة.
+                                </p>
+                            </div>
+                            <button class="bg-gray-100 text-royal px-6 py-2 rounded-full font-bold hover:bg-royal hover:text-white transition">قراءة المزيد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- SEO Keywords Cloud -->
+                <div class="bg-white p-10 rounded-3xl shadow-md">
+                    <h4 class="text-lg font-black mb-6 border-b pb-2">كلمات البحث الشائعة (SEO Keywords):</h4>
+                    <div class="flex flex-wrap gap-3 text-xs md:text-sm text-gray-500">
+                        <span>محل مفاتيح الباحة</span> • <span>نسخ مفاتيح السيارات الباحة</span> • <span>برمجة مفتاح سيارة بالباحة</span> • <span>فتح ابواب سيارات الباحة</span> • <span>محل مفاتيح قريب مني</span> • <span>رقم محل مفاتيح بالباحة</span> • <span>طريق الملك عبدالعزيز الباحة مفاتيح</span> • <span>مفاتيح شاحنات السعودية</span> • <span>برمجة ريموت تاهو الباحة</span> • <span>برمجة مفتاح تويوتا الباحة</span> • <span>نسخ مفتاح شقة</span> • <span>تغيير قلب القفل</span> • <span>مفاتيح الباحة انستقرام</span> • <span>خدمة مفاتيح متنقلة الباحة</span> • <span>فني مفاتيح سيارات سعودي</span> • <span>استخراج كود مفتاح نيسان</span> • <span>الغاء مفاتيح السيارات القديمة</span> • <span>برمجة ريموت كيا</span> • <span>محلات المفاتيح في الباحة</span> • <span>مفتاح مرسيدس الباحة</span> • <span>برمجة بصمة فورد</span> • <span>محل المتخصصون للمفاتيح</span> • <span>فتح تجوري الباحة</span> • <span>نسخ مفاتيح ليزر</span> • <span>قص مفاتيح بالكمبيوتر</span> • <span>صيانة اقفال الفنادق</span> • <span>بطاريات ريموت السيارات</span> • <span>مفاتيح هايلوكس الباحة</span> • <span>فني مفاتيح شاطر</span> • <span>افضل محل برمجة سيارات</span>.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2">
+                        <div class="bg-amber-100 text-amber-800 px-4 py-1 rounded-full text-sm font-bold inline-block mb-4">موقعنا الجغرافي</div>
+                        <h2 class="text-4xl font-black mb-6 text-royal">أهلاً بكم في فرعنا الرئيسي</h2>
+                        <p class="text-lg text-gray-600 mb-8 leading-relaxed text-justify">
+                            يقع مركز <strong>المتخصصون للمفاتيح</strong> في موقع استراتيجي بمدينة الباحة، وتحديداً على <strong>طريق الملك عبدالعزيز</strong>، الشريان الرئيسي للمدينة. موقعنا يسهل الوصول إليه من كافة أرجاء المنطقة، كما نوفر مواقف مريحة لعملائنا أثناء تنفيذ عمليات البرمجة.
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4 bg-gray-50 p-4 rounded-2xl border border-gray-100">
+                                <i class="fas fa-map-marked-alt text-2xl text-royal"></i>
+                                <div>
+                                    <p class="font-bold">العنوان الدقيق:</p>
+                                    <p class="text-gray-500">طريق الملك عبدالعزيز، مدينة الباحة، السعودية</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 bg-gray-50 p-4 rounded-2xl border border-gray-100">
+                                <i class="fas fa-clock text-2xl text-royal"></i>
+                                <div>
+                                    <p class="font-bold">ساعات العمل:</p>
+                                    <p class="text-gray-500">مفتوح يومياً من 8 صباحاً حتى 11 مساءً</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-10">
+                            <a href="https://maps.app.goo.gl/KWcV3zG9L6QE4UWVA" target="_blank" class="inline-flex items-center bg-royal text-white px-8 py-4 rounded-2xl font-black shadow-2xl hover:bg-blue-800">
+                                <i class="fas fa-location-arrow ml-3"></i> الانتقال عبر خرائط جوجل
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 w-full h-[500px] rounded-[40px] overflow-hidden shadow-2xl border-8 border-white">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3717.025348924618!2d41.4641!3d20.0128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e61919f20e3633%3A0x6e8a4a58b8555e71!2z2KfZhNio2KfYrdip!5e0!3m2!1sar!2ssa!4v1620000000000!5m2!1sar!2ssa" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-key text-amber-500 text-3xl ml-3"></i>
+                        <span class="text-2xl font-black">المتخصصون</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">نحن الخيار الأول لأصحاب السيارات الفاخرة والمنازل في الباحة. جودة تدوم وثقة لا تنتهي.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-500">خدماتنا السريعة</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="javascript:void(0)" onclick="showPage('car-keys-page')" class="hover:text-white transition">نسخ مفاتيح السيارات</a></li>
+                        <li><a href="javascript:void(0)" onclick="showPage('programming-page')" class="hover:text-white transition">برمجة ريموتات بصمة</a></li>
+                        <li><a href="javascript:void(0)" onclick="showPage('home-keys-page')" class="hover:text-white transition">فتح أقفال منازل</a></li>
+                        <li><a href="javascript:void(0)" onclick="showPage('truck-keys-page')" class="hover:text-white transition">مفاتيح شاحنات أكتروس</a></li>
+                        <li><a href="#" class="hover:text-white transition">تغيير بطاريات الريموت</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-500">روابط تهمك</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#articles-section" class="hover:text-white transition">المدونة (SEO)</a></li>
+                        <li><a href="#location" class="hover:text-white transition">موقعنا في الباحة</a></li>
+                        <li><a href="tel:+966533040473" class="hover:text-white transition">اتصل بنا</a></li>
+                        <li><a href="#" class="hover:text-white transition">سياسة الضمان</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-500">اتصل بنا</h4>
+                    <div class="text-gray-400 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt"></i>
+                            <span dir="ltr">+966 533 040 473</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>واتساب مباشر 24/7</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@specialistkeys.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm text-gray-500">
+                <p>جميع الحقوق محفوظة &copy; 2024 المتخصصون للمفاتيح والأقفال - الباحة</p>
+                <p class="mt-2">تصميم وبرمجة مخصصة للأرشفة والظهور في نتائج البحث الأولى</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Action -->
+    <a href="https://wa.me/966533040473" class="fixed bottom-6 left-6 z-[200] group">
+        <div class="bg-green-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl group-hover:scale-110 transition-transform relative">
+            <i class="fab fa-whatsapp"></i>
+            <span class="absolute right-full mr-4 bg-white text-gray-800 text-xs font-bold py-2 px-4 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition whitespace-nowrap">راسلنا الآن في الباحة</span>
+        </div>
+    </a>
+
+    <!-- Scripts for Navigation -->
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = ['main-home', 'car-keys-page', 'home-keys-page', 'truck-keys-page', 'programming-page'];
+            pages.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) element.classList.add('hidden-page');
+            });
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageId);
+            if (selectedPage) {
+                selectedPage.classList.remove('hidden-page');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Auto-close menu or smooth scroll logic could go here
+    </script>
+</body>
+</html>
